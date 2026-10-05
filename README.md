@@ -18,12 +18,12 @@
 
 Software Engineer and Architect with a focus on Cloud & DevOps, leading product and technical direction for early-stage platforms end-to-end  architecture, infrastructure, planning docs, and team coordination currently building logistics and fintech adjacent products out of Kampala, Uganda. I also tinker with game narrative design and embedded hardware on the side.
 
-- 🔭 Currently building **My Delivery**  a delivery only logistics platform with geospatial driver matching
-- ☁️ Focused on **cloud infrastructure & DevOps**: containerization, CI/CD, and distributed systems
-- 🌱 Currently learning **Arduino / embedded systems**, coming from a C/C++ background
-- 🎮 Exploring **narrative design** for games (starting with Twine)
-- 💬 Ask me about **system architecture, geospatial matching (H3), Go microservices, or cloud/DevOps pipelines**
-- ⚡ Fun fact: I plan multi-document technical specs (PRD + SRS + diagrams) before a single line of code gets written
+- Currently building **My Delivery**  a delivery only logistics platform with geospatial driver matching
+- Focused on **cloud infrastructure & DevOps**: containerization, CI/CD, and distributed systems
+- Currently learning **Arduino / embedded systems**, coming from a C/C++ background
+- Exploring **narrative design** for games (starting with Twine)
+- Ask me about **system architecture, geospatial matching (H3), Go microservices, or cloud/DevOps pipelines**
+- Fun fact: I plan multi-document technical specs (PRD + SRS + diagrams) before a single line of code gets written
 
 ---
 
@@ -71,7 +71,7 @@ Software Engineer and Architect with a focus on Cloud & DevOps, leading product 
 ## Featured Projects
 
 <details open>
-<summary><b>🚚 My Delivery — Delivery-Only Logistics Platform</b></summary>
+<summary><b>My Delivery — Delivery-Only Logistics Platform</b></summary>
 <br/>
 
 Real-time delivery platform connecting customers with drivers, built with a Go backend and H3 hexagonal geospatial indexing for driver matching.
@@ -97,7 +97,7 @@ Fractional real estate investment platform using blockchain tokenization, target
 </details>
 
 <details>
-<summary><b>🌌 DreamNebula — Social Dream-Sharing Universe</b></summary>
+<summary><b>DreamNebula — Social Dream-Sharing Universe</b></summary>
 <br/>
 
 A social platform where people post their dreams and explore a living universe built from them. Every dream becomes a star, drifting through space alongside others; popular or highly-engaged dreams evolve into larger, more vividly colored stars with richer visual scenarios.
@@ -107,7 +107,7 @@ A social platform where people post their dreams and explore a living universe b
 
 </details>
 <details>
-<summary><b>🤖 Local LLM CLI Tool</b></summary>
+<summary><b>Local LLM CLI Tool</b></summary>
 <br/>
 
 Natural language command-line interface powered by local LLM inference.
