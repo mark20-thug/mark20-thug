@@ -68,65 +68,12 @@ Software Engineer and Architect with a focus on Cloud & DevOps, leading product 
 
 ---
 
-## Featured Projects
-
-<details open>
-<summary><b>My Delivery — Delivery-Only Logistics Platform</b></summary>
-<br/>
-
-Real-time delivery platform connecting customers with drivers, built with a Go backend and H3 hexagonal geospatial indexing for driver matching.
-
-- **Stack**: Go · MapLibre GL · OSRM · Nominatim · NATS · Traefik
-- **Highlights**: Cryptographic QR/PIN custody handover, masked/proxy calling, 17 microservices across 4 team-owned slices
-- **Status**: In active development — web app first, native mobile next
-
-</details>
-
-<details>
-
-
-<details>
-<summary><b>🏘️ ReaFlo — Tokenized Real Estate PropTech</b></summary>
-<br/>
-
-Fractional real estate investment platform using blockchain tokenization, targeting both local (Uganda) and global investors.
-
-- **Stack**: Solidity (ERC-3643/T-REX) · Polygon L2 · Chainlink Oracles · Gnosis Safe
-- **Highlights**: Dual-rail payments (MTN MoMo/Airtel Money + USDC), KYC/AML compliance layer, 4-tier broker module
-
-</details>
-
-<details>
-<summary><b>DreamNebula — Social Dream-Sharing Universe</b></summary>
-<br/>
-
-A social platform where people post their dreams and explore a living universe built from them. Every dream becomes a star, drifting through space alongside others; popular or highly-engaged dreams evolve into larger, more vividly colored stars with richer visual scenarios.
-
-- **Stack**: Vite · React · Go
-- **Highlights**: Dream posts represented as stars in a navigable 3D/2D universe, likes and comments drive visual evolution of each star, dynamic color/scenario generation tied to engagement
-
-</details>
-<details>
-<summary><b>Local LLM CLI Tool</b></summary>
-<br/>
-
-Natural language command-line interface powered by local LLM inference.
-
-- **Stack**: C++ · llama.cpp · nlohmann/json
-- **Highlights**: GBNF grammar-constrained JSON output, small quantized models for low-latency local inference
-
-</details>
-
----
-
 ## GitHub Stats
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=mark20-thug&show_icons=true&theme=tokyonight&hide_border=true"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark20-thug&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mark20-thug&theme=tokyonight&hide_border=true"/>
 
