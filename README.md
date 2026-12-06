@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0B1020&height=210&section=header&text=Sserunjogi%20Mark&fontSize=46&fontColor=ffffff" alt="Sserunjogi Mark" />
+# Sserunjogi Mark
+
+### Software Engineer &middot; Cybersecurity Analyst
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2EA6F5&center=true&vCenter=true&width=720&lines=Shipping+production+systems+end+to+end;Software+engineer+first%2C+security+analyst+alongside;Six+systems+in+daily+use+or+live+on+the+web;Kampala%2C+Uganda+%F0%9F%87%BA%F0%9F%87%AC" alt="Typing SVG" />
 
