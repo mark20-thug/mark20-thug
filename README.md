@@ -4,7 +4,7 @@
 
 ### Software Engineer &middot; Cybersecurity Analyst
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2EA6F5&center=true&vCenter=true&width=720&lines=Shipping+production+systems+end+to+end;Software+engineer+first%2C+security+analyst+alongside;Six+systems+in+daily+use+or+live+on+the+web;Kampala%2C+Uganda+%F0%9F%87%BA%F0%9F%87%AC" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2EA6F5&center=true&vCenter=true&width=720&lines=Shipping+production+systems+end+to+end;Software+engineer+first%2C+security+analyst+alongside;Six+systems+in+daily+use+or+live+on+the+web;Kampala%2C+Uganda" alt="Typing SVG" />
 
 <br/>
 
