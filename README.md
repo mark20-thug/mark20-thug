@@ -23,11 +23,11 @@
 
 > Second-year Software Engineering student at Kampala International University, a junior cybersecurity analyst at BlueRea Technologies, and a developer shipping production software across healthcare, education and retail. I work end to end: requirements, data models, APIs, interfaces and deployment.
 
-| | What I focus on | How it shows up |
-| :-- | :-- | :-- |
-| 🧱 | **Backend and data architecture** | Services, relational schema design and REST APIs with JWT authentication, modelled for concurrency, role-based access and transactions that have to add up |
-| 📴 | **Offline-first systems** | Local-first storage, AES-256 atomic sync and hardware-bound identity, built for classrooms and clinics where connectivity cannot be assumed |
-| 🔐 | **Security-first engineering** | Alert triage, log and traffic analysis, and offensive tooling such as Nmap, Metasploit and Burp Suite, pointed at weak authentication before someone else finds it |
+| What I focus on | How it shows up |
+| :-- | :-- |
+| **Backend and data architecture** | Services, relational schema design and REST APIs with JWT authentication, modelled for concurrency, role-based access and transactions that have to add up |
+| **Offline-first systems** | Local-first storage, AES-256 atomic sync and hardware-bound identity, built for classrooms and clinics where connectivity cannot be assumed |
+| **Security-first engineering** | Alert triage, log and traffic analysis, and offensive tooling such as Nmap, Metasploit and Burp Suite, pointed at weak authentication before someone else finds it |
 
 **Also:** Research and Grants Manager for the KIU Technology Students Association (TESA), and a Biometric Voter Registration operator for Uganda's 2026 General Elections.
 
