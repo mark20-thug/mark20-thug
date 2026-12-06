@@ -13,8 +13,6 @@
 <a href="mailto:sserunjogimark30@gmail.com"><img src="https://img.shields.io/badge/Email-write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/mark20-thug"><img src="https://img.shields.io/badge/GitHub-mark20--thug-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=mark20-thug&label=profile%20views&color=0EA5E9&style=flat-square" alt="Profile views" />
-
 </div>
 
 ---
